@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-29",
+  "skins": [
+    {
+      "id": "Tung tung sahur",
+      "name": "Tung tung sahur",
+      "author": "SKATERmaker",
+      "description": "Tung tung sahur convertido para .rrbskins.",
+      "category": "Personagem",
+      "sizeMB": 0.42,
+      "version": "1.0",
+      "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-skin-tung-tung-sahur/main/assets/Tung%20tung%20sahur.jpg",
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-skin-tung-tung-sahur/main/skins/Tung%20tung%20sahur.rrbskins",
+      "mobileWeight": "leve",
+      "meshes": 0,
+      "textures": 0
+    }
+  ]
+}
